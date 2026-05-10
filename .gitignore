@@ -3,12 +3,10 @@ dist
 uploads
 *.log
 .DS_Store
-.vscode
 .idea
 *.swp
 *.swo
 *~
 config.bat
-.env
 
 /src/generated/prisma
